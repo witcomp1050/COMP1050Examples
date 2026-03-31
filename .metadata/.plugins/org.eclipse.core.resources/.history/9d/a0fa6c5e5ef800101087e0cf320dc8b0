@@ -1,0 +1,26 @@
+package welcome;
+
+public class WhileLoop {
+
+	public static void main(String[] args) {
+		int x = 1, y = 1;	
+		
+		while (x<100) {
+			x *= 2;			
+			y++;		
+		}
+		
+		System.out.printf("%d %d", x, y);
+		
+		int a = 100, b = 1;	
+		
+		while (a<100) {
+			a *= 2;			
+			b++;		
+		}
+		
+		System.out.printf("%d %d", x, y);
+
+	}
+
+}

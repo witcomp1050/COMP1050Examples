@@ -1,0 +1,14 @@
+package welcome;
+
+public class ForEachLoop {
+	public static void main(String[] args) {
+		int[] phone = {8, 6, 7, 5, 3, 0, 9};
+		
+		for (int x : phone) {			
+			System.out.printf("%d", x);
+		}
+		System.out.printf(" Jenny%n");
+
+	}
+
+}

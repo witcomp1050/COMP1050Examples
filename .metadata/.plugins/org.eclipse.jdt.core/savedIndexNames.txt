@@ -1,0 +1,13 @@
+INDEX VERSION 1.134+C:\Users\yetun\Eclipse Workspace Spring 2026\COMP1050sP2026\.metadata\.plugins\org.eclipse.jdt.core
+2279522520.index
+1865797976.index
+4116153708.index
+3487980841.index
+1107634026.index
+3440150317.index
+1010899540.index
+4002383645.index
+2706501414.index
+2938952382.index
+1808637612.index
+1623275108.index
